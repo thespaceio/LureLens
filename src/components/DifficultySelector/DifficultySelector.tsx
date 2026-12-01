@@ -275,11 +275,11 @@ export function DifficultySelector({ playerName, sessions, initialLevel, onNameC
       {closedUntil && (
         <section id="game-night-closed" role="status" className="rounded-xl border border-primary/40 bg-primary/10 p-5 text-center sm:p-6">
           <CalendarDays className="mx-auto mb-2 size-7 text-primary" aria-hidden="true" />
-          <h2 className="text-lg font-semibold text-foreground">Ranked rounds open on Fridays. Practice is open now.</h2>
+          <h2 className="text-lg font-semibold text-foreground">Ranked rounds open on Fridays and Sundays. Practice is open now.</h2>
           <p className="mx-auto mt-2 max-w-prose text-sm text-muted-foreground">
             Rounds you play today count towards your progress, not the scoreboard. The next Game Night is{' '}
-            <strong className="text-foreground">{closedUntil}</strong>: ranked rounds open from midnight to midnight West Africa
-            Time, and the Th3 SpaceIO community plays together live at 6pm.
+            <strong className="text-foreground">{closedUntil}</strong>: ranked rounds open all day, from midnight to midnight West Africa
+            Time, and the Th3 SpaceIO community plays together live on Sundays at 7pm.
           </p>
           <p className="mx-auto mt-2 max-w-prose text-sm text-muted-foreground">
             Running a class or staff training?{' '}
@@ -325,7 +325,7 @@ export function DifficultySelector({ playerName, sessions, initialLevel, onNameC
             change, a boss or friend asking for money), it also counts as correct.
           </li>
           <li>Need a moment? <strong className="text-foreground">Pause</strong> stops the clock and hides the message. Switching apps pauses automatically.</li>
-          <li>Ranked rounds open on Fridays (Game Night). Any other day, and any round with a channel, topic or <strong className="text-foreground">No timer</strong>, is practice: it counts towards your progress but not the scoreboard.</li>
+          <li>Ranked rounds open on Fridays and Sundays (Game Night). Any other day, and any round with a channel, topic or <strong className="text-foreground">No timer</strong>, is practice: it counts towards your progress but not the scoreboard.</li>
           <li>Score <strong className="text-foreground">80% or more in a certificate round at every level</strong> to earn a LureLens certificate (see Progress).</li>
           <li>Shortcuts: <kbd className="font-mono">L</kbd> legitimate, <kbd className="font-mono">P</kbd> phishing, <kbd className="font-mono">V</kbd> verify first, <kbd className="font-mono">S</kbd> skip, <kbd className="font-mono">Enter</kbd> next.</li>
         </ul>

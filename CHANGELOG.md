@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.8.1 (1 December 2026)
+
+### Changed
+- **Game Night is now on Fridays and Sundays.** Ranked rounds and the online scoreboard open all day, midnight to midnight West Africa Time, on both days, and the community plays live on Sundays at 7pm. On other days the home screen shows the date of the next open day and practice stays open. The rule is in `src/lib/gameNight.ts`.
+
 ## 2.8.0 (13 November 2026)
 
 ### New
