@@ -325,7 +325,7 @@ export function DifficultySelector({ playerName, sessions, initialLevel, onNameC
             change, a boss or friend asking for money), it also counts as correct.
           </li>
           <li>Need a moment? <strong className="text-foreground">Pause</strong> stops the clock and hides the message. Switching apps pauses automatically.</li>
-          <li>Ranked rounds open on Fridays and Sundays (Game Night). Any other day, and any round with a channel, topic or <strong className="text-foreground">No timer</strong>, is practice: it counts towards your progress but not the scoreboard.</li>
+          <li>Ranked rounds are open every day. A round with a channel, topic or <strong className="text-foreground">No timer</strong> is practice: it counts towards your progress but not the scoreboard.</li>
           <li>Score <strong className="text-foreground">80% or more in a certificate round at every level</strong> to earn a LureLens certificate (see Progress).</li>
           <li>Shortcuts: <kbd className="font-mono">L</kbd> legitimate, <kbd className="font-mono">P</kbd> phishing, <kbd className="font-mono">V</kbd> verify first, <kbd className="font-mono">S</kbd> skip, <kbd className="font-mono">Enter</kbd> next.</li>
         </ul>

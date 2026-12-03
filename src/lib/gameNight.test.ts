@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { isGameNight, nextGameNight, nextGameNightLabel } from '@/lib/gameNight';
+import { isGameNight as isOpen, nextGameNight, nextGameNightLabel } from '@/lib/gameNight';
 
 // 6 November 2026 is a Friday, 8 November a Sunday. WAT is UTC+1.
 const at = (iso: string) => Date.parse(iso);
+// The Friday and Sunday rule, as it applies when public play is restricted to Game Night days.
+const isGameNight = (now: number, restricted = true) => isOpen(now, restricted);
 
 describe('isGameNight', () => {
   it('opens for the whole of Friday in West Africa Time', () => {
@@ -30,7 +32,12 @@ describe('isGameNight', () => {
     expect(isGameNight(at('2026-12-31T23:30:00Z'))).toBe(true); // Fri 1 Jan 2027, 00:30 WAT
   });
 
-  it('is always open when Friday-only is switched off', () => {
+  it('is open every day by default', () => {
+    expect(isOpen(at('2026-11-04T12:00:00Z'))).toBe(true); // Wednesday
+    expect(isOpen(at('2026-11-09T12:00:00Z'))).toBe(true); // Monday
+  });
+
+  it('is open every day when the restriction is switched off', () => {
     expect(isGameNight(at('2026-11-04T12:00:00Z'), false)).toBe(true);
   });
 });

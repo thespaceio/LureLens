@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.8.2 (3 December 2026)
+
+### Changed
+- **LureLens is open every day.** Ranked rounds and the online scoreboard no longer wait for Game Night: any level can be played ranked on any day. Game Night is still when the Th3 SpaceIO community plays together live, on Sundays at 7pm West Africa Time. Rounds with a channel, a topic or No timer are still practice. To restrict ranked rounds to Fridays and Sundays again, set `RESTRICT_TO_GAME_DAYS` in `src/lib/gameNight.ts`.
+
 ## 2.8.1 (1 December 2026)
 
 ### Changed

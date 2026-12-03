@@ -1,12 +1,10 @@
-// Game Night: public rounds open on Fridays and Sundays, all day, from midnight
-// to midnight West Africa Time (WAT, UTC+1 all year, no daylight saving). The
-// Th3 SpaceIO community plays together live on Sundays at 7pm.
+// Game Night: the Th3 SpaceIO community plays together live on Sundays at 7pm
+// West Africa Time (WAT, UTC+1 all year, no daylight saving).
 //
-// Always open, every day: Classroom rounds (trainers and business training),
-// certificate checks, the scoreboard, Progress, About and Privacy.
-//
-// To open public play every day again, set FRIDAY_ONLY to false.
-export const FRIDAY_ONLY = true;
+// Public play is open every day, ranked included. To restrict ranked rounds to
+// Game Night days again (Fridays and Sundays, midnight to midnight WAT), set
+// RESTRICT_TO_GAME_DAYS to true.
+export const RESTRICT_TO_GAME_DAYS = false;
 
 /** Where people find Game Night and the community. */
 export const GAME_NIGHT_URL = 'https://th3spaceio.pages.dev/game-night';
@@ -25,9 +23,9 @@ function wat(now: number): Date {
   return new Date(now + WAT_OFFSET_MS);
 }
 
-/** True when public rounds are open: any time on a Friday or a Sunday, WAT (or always, if FRIDAY_ONLY is off). */
-export function isGameNight(now: number = Date.now(), fridayOnly: boolean = FRIDAY_ONLY): boolean {
-  if (!fridayOnly) return true;
+/** True when ranked rounds are open: always, unless RESTRICT_TO_GAME_DAYS is on, then any time on a Friday or Sunday, WAT. */
+export function isGameNight(now: number = Date.now(), restricted: boolean = RESTRICT_TO_GAME_DAYS): boolean {
+  if (!restricted) return true;
   return GAME_DAYS.includes(wat(now).getUTCDay());
 }
 
